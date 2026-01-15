@@ -1,9 +1,9 @@
 <div align="center">
 
-run "pnpm install"
-run "pnpm build:firefox"
-copy manifrest from dist_1_2.zip to manifest in dist
-this repo is forked from another, below is the readme of the main repo
+run "pnpm install" <br>
+run "pnpm build:firefox" <br>
+copy manifrest from dist_1_2.zip to manifest in dist <br>
+this repo is forked from another, below is the readme of the main repo <br>
 
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/99cb6303-64e4-4bed-bf3f-35735353e6de" />
