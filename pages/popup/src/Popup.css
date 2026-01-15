@@ -1,0 +1,47 @@
+.popup-container {
+  background-color: #121212; /* Dark background */
+  color: #ffffff; /* Light text color */
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 20px;
+  width: 300px; /* Set a fixed width for the popup */
+}
+
+.popup-title {
+  font-size: 1.5em;
+  margin-bottom: 20px;
+}
+
+.popup-label {
+  display: block;
+  margin-bottom: 15px;
+}
+
+.popup-range {
+  width: 100%;
+  margin: 10px 0;
+}
+
+.popup-checkbox {
+  margin-left: 10px;
+}
+
+.popup-button {
+  background-color: #6200ea; /* Purple button */
+  color: #ffffff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.popup-button:hover {
+  background-color: #3700b3; /* Darker purple on hover */
+}
+
+.popup-value {
+  margin-left: 10px;
+  font-weight: bold;
+}
+
